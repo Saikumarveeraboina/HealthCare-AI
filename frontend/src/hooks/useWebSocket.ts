@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import type { ClientMessage, ServerMessage, ConnectionStatus, MedicalReport } from '../types/socket';
 import { AudioPlayerQueue } from '../audio/AudioPlayerQueue';
 
-const WS_URL = 'ws://localhost:3000';
+const WS_URL = import.meta.env.VITE_WS_URL || 'wss://healthcare-ai-ade8.onrender.com';
 
 export const useWebSocket = () => {
   const [status, setStatus] = useState<ConnectionStatus>('idle');

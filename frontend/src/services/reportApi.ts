@@ -6,7 +6,7 @@ export interface StoredMedicalReport extends Omit<MedicalReport, 'generatedAt'> 
   status?: string;
 }
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://healthcare-ai-ade8.onrender.com/api';
 
 export const reportApi = {
   getReports: async (): Promise<StoredMedicalReport[]> => {
